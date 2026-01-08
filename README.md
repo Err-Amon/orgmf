@@ -243,3 +243,4 @@ All errors are logged with context to help users resolve issues quickly.
 ---
 
 **Made with ❤️ for organized file systems**
+
