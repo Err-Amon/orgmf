@@ -1,8 +1,4 @@
 package com.orgmf.cli;
-
-/**
- * Parses command line arguments into structured options
- */
 public class CommandLineParser {
     
     public static CommandLineOptions parse(String[] args) {
